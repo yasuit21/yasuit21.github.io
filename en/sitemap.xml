@@ -2,6 +2,77 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://yasuit21.github.io/en/news/2026/12/0041/</loc>
+    <lastmod>2026-12-31T18:55:17+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://yasuit21.github.io/ja/news/2026/12/0041/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yasuit21.github.io/en/news/2026/12/0041/"
+                />
+  </url><url>
+    <loc>https://yasuit21.github.io/en/tags/agu/</loc>
+    <lastmod>2026-12-31T18:55:17+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://yasuit21.github.io/ja/tags/agu/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yasuit21.github.io/en/tags/agu/"
+                />
+  </url><url>
+    <loc>https://yasuit21.github.io/en/categories/</loc>
+    <lastmod>2026-12-31T18:55:17+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://yasuit21.github.io/ja/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yasuit21.github.io/en/categories/"
+                />
+  </url><url>
+    <loc>https://yasuit21.github.io/en/categories/conference/</loc>
+    <lastmod>2026-12-31T18:55:17+09:00</lastmod>
+  </url><url>
+    <loc>https://yasuit21.github.io/en/categories/news/</loc>
+    <lastmod>2026-12-31T18:55:17+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://yasuit21.github.io/ja/categories/news/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yasuit21.github.io/en/categories/news/"
+                />
+  </url><url>
+    <loc>https://yasuit21.github.io/en/tags/ssj/</loc>
+    <lastmod>2026-12-31T18:55:17+09:00</lastmod>
+  </url><url>
+    <loc>https://yasuit21.github.io/en/tags/</loc>
+    <lastmod>2026-12-31T18:55:17+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://yasuit21.github.io/ja/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yasuit21.github.io/en/tags/"
+                />
+  </url><url>
     <loc>https://yasuit21.github.io/en/</loc>
     <lastmod>2026-07-06T12:43:53+09:00</lastmod>
     <xhtml:link
@@ -47,19 +118,6 @@
                 href="https://yasuit21.github.io/en/post/2026/07/0009/"
                 />
   </url><url>
-    <loc>https://yasuit21.github.io/en/tags/</loc>
-    <lastmod>2026-07-06T12:38:46+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://yasuit21.github.io/ja/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://yasuit21.github.io/en/tags/"
-                />
-  </url><url>
     <loc>https://yasuit21.github.io/en/hypo/</loc>
     <lastmod>2026-07-06T12:38:46+09:00</lastmod>
     <xhtml:link
@@ -73,19 +131,6 @@
                 href="https://yasuit21.github.io/en/hypo/"
                 />
   </url><url>
-    <loc>https://yasuit21.github.io/en/tags/agu/</loc>
-    <lastmod>2025-12-27T21:39:59+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://yasuit21.github.io/ja/tags/agu/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://yasuit21.github.io/en/tags/agu/"
-                />
-  </url><url>
     <loc>https://yasuit21.github.io/en/news/2025/12/0037/</loc>
     <lastmod>2025-12-27T21:39:59+09:00</lastmod>
     <xhtml:link
@@ -97,35 +142,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://yasuit21.github.io/en/news/2025/12/0037/"
-                />
-  </url><url>
-    <loc>https://yasuit21.github.io/en/categories/</loc>
-    <lastmod>2026-07-05T23:26:15+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://yasuit21.github.io/ja/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://yasuit21.github.io/en/categories/"
-                />
-  </url><url>
-    <loc>https://yasuit21.github.io/en/categories/conference/</loc>
-    <lastmod>2025-12-27T21:39:59+09:00</lastmod>
-  </url><url>
-    <loc>https://yasuit21.github.io/en/categories/news/</loc>
-    <lastmod>2026-07-05T23:26:15+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://yasuit21.github.io/ja/categories/news/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://yasuit21.github.io/en/categories/news/"
                 />
   </url><url>
     <loc>https://yasuit21.github.io/en/tags/star-e/</loc>
@@ -351,9 +367,6 @@
                 hreflang="en"
                 href="https://yasuit21.github.io/en/news/2024/10/0023/"
                 />
-  </url><url>
-    <loc>https://yasuit21.github.io/en/tags/ssj/</loc>
-    <lastmod>2025-06-01T21:36:22+09:00</lastmod>
   </url><url>
     <loc>https://yasuit21.github.io/en/tags/nankai/</loc>
     <lastmod>2025-06-01T21:36:22+09:00</lastmod>
@@ -761,7 +774,7 @@
                 />
   </url><url>
     <loc>https://yasuit21.github.io/en/publication/</loc>
-    <lastmod>2026-07-07T11:46:32+09:00</lastmod>
+    <lastmod>2026-08-31T11:17:43+09:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
